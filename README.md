@@ -9,7 +9,7 @@
 <table align="center">
 <tr>
 <td width="200"><b>Education:</b></td>
-<td>B.E Computer Engineering at <a href="https://www.dbatu.ac.in/">Dr. Babasaheb Ambedkar Technological University</a> (Graduating June 2026)</td>
+<td>B.E Computer Engineering at <a href="https://www.dbatu.ac.in/">Dr. Babasaheb Ambedkar Technological University</a> </td>
 </tr>
 <tr>
 <td><b>Current Role:</b></td>
