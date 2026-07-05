@@ -130,7 +130,7 @@
 
 <div align="center">
 
-[![View Code](https://img.shields.io/badge/View_Code-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Yashdudhani)&nbsp;&nbsp;
+[![View Code](https://img.shields.io/badge/View_Code-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Yashdudhani/HSBC-Credit-Card-Intelligence-Dashboard)&nbsp;&nbsp;
 ![Microsoft Certified](https://img.shields.io/badge/PL--300_Certified-0078D4?style=for-the-badge&logo=microsoft&logoColor=white)
 
 </div>
@@ -183,7 +183,7 @@
 
 <div align="center">
 
-[![View Code](https://img.shields.io/badge/View_Code-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Yashdudhani)
+[![View Code](https://img.shields.io/badge/View_Code-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Yashdudhani/Shopeasy-consumer-intelligence-funnel-and-sentiment-analysis)
 
 
 ---
