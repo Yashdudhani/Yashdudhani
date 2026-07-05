@@ -79,7 +79,7 @@
 
 <div align="center">
 
-[![View Code](https://img.shields.io/badge/View_Code-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/helloworld880/Vendor-Insight-360)&nbsp;&nbsp;
+[![View Code](https://img.shields.io/badge/View_Code-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/YashdudhaniVendor-Insight-360)&nbsp;&nbsp;
 ![Pentagon Space](https://img.shields.io/badge/Pentagon_Space_Internship-0A66C2?style=for-the-badge&logo=briefcase&logoColor=white)
 
 </div>
@@ -130,7 +130,7 @@
 
 <div align="center">
 
-[![View Code](https://img.shields.io/badge/View_Code-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/helloworld880)&nbsp;&nbsp;
+[![View Code](https://img.shields.io/badge/View_Code-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Yashdudhani)&nbsp;&nbsp;
 ![Microsoft Certified](https://img.shields.io/badge/PL--300_Certified-0078D4?style=for-the-badge&logo=microsoft&logoColor=white)
 
 </div>
